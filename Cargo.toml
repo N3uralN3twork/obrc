@@ -1,0 +1,11 @@
+[package]
+name = "obrc"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+lto = "fat"
+panic = "abort"
+debug = "line-tables-only"
+
+[dependencies]
